@@ -11,7 +11,7 @@ The dashboard helps understand payment trends, identify top-performing merchants
 - Analyze successful and failed transactions.
 - Calculate transaction success rates across different categories.
 - Identify categories with higher and lower transaction performance.
-- Analyze monthly transaction trends and business growth.
+- Analyze monthly transaction trends and business growth
 - Compare transaction performance across different states.
 - Provide interactive business insights through KPI cards, charts, and filters.
 
