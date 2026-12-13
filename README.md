@@ -1,2 +1,5 @@
 # upi-merchant-payment-analytics
-Interactive Power BI dashboard analyzing UPI merchant performance, GMV, transaction trends, payment success rates, category performance, and state-wise payment analytics using DAX and Power Query.
+## Project Overview
+he UPI Merchant & Payment Analytics project focuses on analyzing merchant performance and payment transaction data using Microsoft Power BI.
+The objective of this project is to transform raw merchant, customer, and transaction datasets into an interactive business intelligence dashboard that provides insights into merchant activity, Gross Merchandise Value (GMV), transaction performance, payment success rates, category-wise performance, and geographical transaction distribution.
+The dashboard helps understand payment trends, identify top-performing merchants, evaluate transaction success rates, and monitor business performance across different categories and states.
