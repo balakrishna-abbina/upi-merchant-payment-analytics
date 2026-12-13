@@ -5,3 +5,14 @@ The objective of this project is to transform raw merchant, customer, and transa
 The dashboard helps understand payment trends, identify top-performing merchants, evaluate transaction success rates, and monitor business performance across different categories and states.
 
 ##Business Objectives
+- Analyze total merchant registrations and active merchant performance.
+- Monitor merchant GMV and identify top-performing merchants.
+- Evaluate overall transaction volume and payment performance.
+- Analyze successful and failed transactions.
+- Calculate transaction success rates across different categories.
+- Identify categories with higher and lower transaction performance.
+- Analyze monthly transaction trends and business growth.
+- Compare transaction performance across different states.
+- Provide interactive business insights through KPI cards, charts, and filters.
+
+
