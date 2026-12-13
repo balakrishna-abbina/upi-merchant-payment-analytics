@@ -47,3 +47,58 @@ The intended analytical model uses:
 The transaction table acts as the central fact table, while Customers, Merchants, and Calendar provide descriptive information for analysis.
 
 ## DAX Measures & Calculations
+- SUM()
+- CALCULATE()
+- COUNTROWS()
+- DISTINCTCOUNT()
+- DIVIDE()
+- TOPN()
+- ADDCOLUMNS()
+- CONCATENATEX()
+- SAMEPERIODLASTYEAR()
+- VAR
+
+ ## Dashboard Development & Visualizations
+ Key Performance Indicators (KPIs)
+
+- Total Merchants
+- Active Merchants
+- Merchant GMV
+- Top Merchant Name
+
+Dashboard Visualizations
+
+1. Category-wise Transaction Analysis
+
+- Successful transactions across different categories.
+- Comparison of category-level transaction performance.
+
+2. Merchant GMV Analysis
+
+- Merchant-wise GMV comparison.
+- Identification of top-performing merchants.
+
+3. Monthly Transaction Trend
+
+- Total transaction trends.
+- Successful transaction trends.
+- Month-wise transaction comparison.
+
+4. Category Success Rate
+
+- Success rate comparison across categories.
+- Identification of categories with different payment performance.
+
+5. State-wise Transaction Analysis
+
+- Total transactions across different states.
+- Successful transactions by state.
+- Geographical comparison of payment activity.
+
+Interactive Filters
+
+- State
+- Category
+- Payment Method
+
+s
