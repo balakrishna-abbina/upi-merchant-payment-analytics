@@ -101,4 +101,8 @@ Interactive Filters
 - Category
 - Payment Method
 
-s
+## Conclusion
+This project demonstrates the application of Power BI and business analytics techniques to merchant and payment transaction data.
+
+By combining data modeling, DAX calculations, and interactive visualizations, the dashboard provides meaningful insights into merchant performance, GMV, transaction success rates, category performance, and geographical payment trends
+
