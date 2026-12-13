@@ -4,7 +4,7 @@ The UPI Merchant & Payment Analytics project focuses on analyzing merchant perfo
 The objective of this project is to transform raw merchant, customer, and transaction datasets into an interactive business intelligence dashboard that provides insights into merchant activity, Gross Merchandise Value (GMV), transaction performance, payment success rates, category-wise performance, and geographical transaction distribution.
 The dashboard helps understand payment trends, identify top-performing merchants, evaluate transaction success rates, and monitor business performance across different categories and states.
 
-##Business Objectives
+## Business Objectives
 - Analyze total merchant registrations and active merchant performance.
 - Monitor merchant GMV and identify top-performing merchants.
 - Evaluate overall transaction volume and payment performance.
