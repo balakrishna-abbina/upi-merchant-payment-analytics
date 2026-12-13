@@ -23,4 +23,17 @@ The dashboard helps understand payment trends, identify top-performing merchants
 
 -<a href="https://github.com/balakrishna-abbina/upi-merchant-payment-analytics/blob/main/transactions_with_merchant.xlsx">transactions_merchant/a>
 
+## Tools & Technologies
+
+- Microsoft Power BI: Interactive dashboard development and business reporting.
+- DAX: KPI calculations, transaction measures, merchant performance metrics, and time-based calculations.
+- Power Query: Data preparation and transformation.
+- Data Modeling: Relationships between Customers, Merchants, Transactions, and Calendar tables.
+- Excel / CSV: Source data handling and dataset preparation.
+
+## Data Modeling
+Designed a relational data model to connect the business datasets and support cross-table analysis.
+
+-<a href="https://github.com/balakrishna-abbina/upi-merchant-payment-analytics/blob/main/Screenshot%202026-12-13%20181309.png">image</a>
+
 
