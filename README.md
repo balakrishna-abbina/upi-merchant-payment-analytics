@@ -36,4 +36,14 @@ Designed a relational data model to connect the business datasets and support cr
 
 -<a href="https://github.com/balakrishna-abbina/upi-merchant-payment-analytics/blob/main/Screenshot%202026-12-13%20181309.png">image</a>
 
+Relationship design
 
+The intended analytical model uses:
+
+- Customers (1) → (*) Transactions
+- Merchants (1) → (*) Transactions
+- Calendar (1) → (*) Transactions
+
+The transaction table acts as the central fact table, while Customers, Merchants, and Calendar provide descriptive information for analysis.
+
+## DAX Measures & Calculations
